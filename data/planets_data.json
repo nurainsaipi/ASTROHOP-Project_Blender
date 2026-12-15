@@ -1,0 +1,161 @@
+{
+  "game_title": "AstroHop",
+  "planets": [
+    {
+      "order": 1,
+      "id": "mercury",
+      "name_id": "Mercury",
+      "name_en": "Mercury",
+      "object_name": "Planet_Mercury",
+      "trigger_name": "Trigger_Planet_Mercury",
+      "has_quiz_after": true,
+      "checkpoint_after": false,
+      "facts": [
+        "Mercury is the closest planet to the Sun and also the smallest planet in our Solar System! Because it is so close to the Sun, one year on Mercury lasts only 88 Earth days. That's a really short year!"
+      ],
+      "nickname": "THE SWIFT PLANET",
+      "image": "imgFactsPlanet/mercury.png",
+      "quiz_about_planet": 1,
+      "order_label": "1st Planet",
+      "type": "Terrestrial",
+      "moons": "No Moons"
+    },
+    {
+      "order": 2,
+      "id": "venus",
+      "name_id": "Venus",
+      "name_en": "Venus",
+      "object_name": "Planet_Venus",
+      "trigger_name": "Trigger_Planet_Venus",
+      "has_quiz_after": true,
+      "quiz_about_planet": 2,
+      "checkpoint_after": true,
+      "checkpoint_name": "Checkpoint_01",
+      "facts": [
+        "Venus is actually the hottest planet in our Solar System, even hotter than Mercury, which is closer to the Sun! This happens because Venus has a thick atmosphere that traps heat like a giant greenhouse. The heat cannot easily escape, making its temperature extremely high!"
+      ],
+      "nickname": "THE HOTTEST PLANET",
+      "image": "imgFactsPlanet/venus.png",
+      "order_label": "2nd Planet",
+      "type": "Terrestrial",
+      "moons": "No Moons"
+    },
+    {
+      "order": 3,
+      "id": "earth",
+      "name_id": "Earth",
+      "name_en": "Earth",
+      "object_name": "Planet_Earth",
+      "trigger_name": "Trigger_Planet_Earth",
+      "has_quiz_after": true,
+      "quiz_about_planet": 3,
+      "checkpoint_after": false,
+      "facts": [
+        "Earth is the only planet currently known to support life! About 71% of its surface is covered by water, from enormous oceans to deep seas. Earth also has one natural satellite, the Moon. You could say Earth is a very special home for all of us!"
+      ],
+      "nickname": "OUR HOME PLANET",
+      "image": "imgFactsPlanet/earth.png",
+      "order_label": "3rd Planet",
+      "type": "Terrestrial",
+      "moons": "1 Moon"
+    },
+    {
+      "order": 4,
+      "id": "mars",
+      "name_id": "Mars",
+      "name_en": "Mars",
+      "object_name": "Planet_Mars",
+      "trigger_name": "Trigger_Planet_Mars",
+      "has_quiz_after": true,
+      "quiz_about_planet": 4,
+      "checkpoint_after": true,
+      "checkpoint_name": "Checkpoint_02",
+      "facts": [
+        "Mars is called the Red Planet because its surface contains iron oxide, which is similar to rust! This reddish material makes Mars look like it is covered in red dust. Even more interesting, Mars has two small moons named Phobos and Deimos!"
+      ],
+      "nickname": "THE RED PLANET",
+      "image": "imgFactsPlanet/mars.png",
+      "order_label": "4th Planet",
+      "type": "Terrestrial",
+      "moons": "2 Moons"
+    },
+    {
+      "order": 5,
+      "id": "jupiter",
+      "name_id": "Jupiter",
+      "name_en": "Jupiter",
+      "object_name": "Planet_Jupiter",
+      "trigger_name": "Trigger_Planet_Jupiter",
+      "has_quiz_after": true,
+      "quiz_about_planet": 5,
+      "checkpoint_after": false,
+      "facts": [
+        "Jupiter is the largest planet in our Solar System! It is so enormous that more than 1,300 Earths could fit inside it. Jupiter also has a giant storm called the Great Red Spot, which has lasted for hundreds of years. Imagine a storm that keeps going for that long!"
+      ],
+      "nickname": "THE GAS GIANT",
+      "image": "imgFactsPlanet/jupiter.png",
+      "order_label": "5th Planet",
+      "type": "Gas Giant",
+      "moons": "95 Moons"
+    },
+    {
+      "order": 6,
+      "id": "saturn",
+      "name_id": "Saturn",
+      "name_en": "Saturn",
+      "object_name": "Planet_Saturn",
+      "trigger_name": "Trigger_Planet_Saturn",
+      "has_quiz_after": true,
+      "quiz_about_planet": 6,
+      "checkpoint_after": true,
+      "checkpoint_name": "Checkpoint_03",
+      "facts": [
+        "Saturn is famous for its beautiful rings! But did you know that these rings are not made of one giant solid object? They are made of billions of pieces of ice, rock, and dust orbiting the planet. What an amazing sight in space!"
+      ],
+      "nickname": "THE RINGED PLANET",
+      "image": "imgFactsPlanet/saturn.png",
+      "order_label": "6th Planet",
+      "type": "Gas Giant",
+      "moons": "146 Moons"
+    },
+    {
+      "order": 7,
+      "id": "uranus",
+      "name_id": "Uranus",
+      "name_en": "Uranus",
+      "object_name": "Planet_Uranus",
+      "trigger_name": "Trigger_Planet_Uranus",
+      "has_quiz_after": true,
+      "quiz_about_planet": 7,
+      "checkpoint_after": false,
+      "facts": [
+        "Uranus is unique because it rotates almost like a ball rolling along its orbit! Its axis is tilted by about 98 degrees, making it appear to spin on its side. Its beautiful blue-green color comes from methane gas in its atmosphere. Pretty unusual, right?"
+      ],
+      "nickname": "THE SIDEWAYS PLANET",
+      "image": "imgFactsPlanet/uranus.png",
+      "order_label": "7th Planet",
+      "type": "Ice Giant",
+      "moons": "28 Moons"
+    },
+    {
+      "order": 8,
+      "id": "neptune",
+      "name_id": "Neptune",
+      "name_en": "Neptune",
+      "object_name": "Planet_Neptune",
+      "trigger_name": "Trigger_Planet_Neptune",
+      "has_quiz_after": true,
+      "quiz_about_planet": 8,
+      "checkpoint_after": false,
+      "is_final_planet": true,
+      "facts": [
+        "Neptune is the farthest planet from the Sun among the eight major planets! Even though it is so far away, it has incredibly powerful winds, some of the fastest in our Solar System. Here's another cool fact: scientists predicted Neptune's existence through mathematical calculations before it was finally discovered using a telescope!"
+      ],
+      "nickname": "THE WINDY PLANET",
+      "image": "imgFactsPlanet/neptune.png",
+      "order_label": "8th Planet",
+      "type": "Ice Giant",
+      "moons": "16 Moons"
+    }
+  ]
+}

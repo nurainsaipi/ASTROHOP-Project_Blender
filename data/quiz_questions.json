@@ -1,0 +1,295 @@
+{
+  "note": "Each planet shows ALL its questions in one quiz session (in seq order). random=true = bonus question: 15 s, must pick the correct answer to continue.",
+  "questions": [
+    {
+      "id": 1,
+      "about_planet_order": 1,
+      "about_planet_name": "Mercury",
+      "triggered_after_planet": 1,
+      "seq": 1,
+      "question": "Which planet is closest to the Sun?",
+      "options": [
+        "Venus",
+        "Mercury",
+        "Mars",
+        "Earth"
+      ],
+      "correct_index": 1,
+      "duration": 10
+    },
+    {
+      "id": 2,
+      "about_planet_order": 1,
+      "about_planet_name": "Mercury",
+      "triggered_after_planet": 1,
+      "seq": 2,
+      "question": "Which of the following best describes Mercury?",
+      "options": [
+        "The largest planet in the Solar System",
+        "The smallest planet in the Solar System",
+        "The hottest planet in the Solar System",
+        "The planet with the most moons"
+      ],
+      "correct_index": 1,
+      "duration": 10
+    },
+    {
+      "id": 3,
+      "about_planet_order": 2,
+      "about_planet_name": "Venus",
+      "triggered_after_planet": 2,
+      "seq": 1,
+      "question": "Which is the hottest planet in our Solar System?",
+      "options": [
+        "Mercury",
+        "Venus",
+        "Mars",
+        "Jupiter"
+      ],
+      "correct_index": 1,
+      "duration": 10
+    },
+    {
+      "id": 4,
+      "about_planet_order": 2,
+      "about_planet_name": "Venus",
+      "triggered_after_planet": 2,
+      "seq": 2,
+      "question": "Why is Venus the hottest planet in our Solar System?",
+      "options": [
+        "It is the closest planet to the Sun",
+        "Its thick atmosphere traps heat",
+        "It has many active volcanoes",
+        "It receives the most sunlight"
+      ],
+      "correct_index": 1,
+      "duration": 10
+    },
+    {
+      "id": 5,
+      "about_planet_order": 3,
+      "about_planet_name": "Earth",
+      "triggered_after_planet": 3,
+      "seq": 1,
+      "question": "Which planet is known to have liquid water oceans on its surface and support life?",
+      "options": [
+        "Mars",
+        "Venus",
+        "Earth",
+        "Neptune"
+      ],
+      "correct_index": 2,
+      "duration": 10
+    },
+    {
+      "id": 6,
+      "about_planet_order": 3,
+      "about_planet_name": "Earth",
+      "triggered_after_planet": 3,
+      "seq": 2,
+      "question": "Approximately how much of Earth's surface is covered by water?",
+      "options": [
+        "30%",
+        "50%",
+        "71%",
+        "90%"
+      ],
+      "correct_index": 2,
+      "duration": 10
+    },
+    {
+      "id": 7,
+      "about_planet_order": 4,
+      "about_planet_name": "Mars",
+      "triggered_after_planet": 4,
+      "seq": 1,
+      "question": "Which planet is known as the \"Red Planet\" because of iron oxide on its surface?",
+      "options": [
+        "Mars",
+        "Venus",
+        "Mercury",
+        "Jupiter"
+      ],
+      "correct_index": 0,
+      "duration": 10
+    },
+    {
+      "id": 8,
+      "about_planet_order": 4,
+      "about_planet_name": "Mars",
+      "triggered_after_planet": 4,
+      "seq": 2,
+      "question": "How many natural moons does Mars have?",
+      "options": [
+        "One",
+        "Two",
+        "Three",
+        "Four"
+      ],
+      "correct_index": 1,
+      "duration": 10
+    },
+    {
+      "id": 9,
+      "about_planet_order": 5,
+      "about_planet_name": "Jupiter",
+      "triggered_after_planet": 5,
+      "seq": 1,
+      "question": "Which is the largest planet in our Solar System?",
+      "options": [
+        "Saturn",
+        "Neptune",
+        "Jupiter",
+        "Uranus"
+      ],
+      "correct_index": 2,
+      "duration": 10
+    },
+    {
+      "id": 10,
+      "about_planet_order": 5,
+      "about_planet_name": "Jupiter",
+      "triggered_after_planet": 5,
+      "seq": 2,
+      "question": "What is the famous Great Red Spot on Jupiter?",
+      "options": [
+        "A massive active volcano",
+        "A giant, long-lasting storm",
+        "A deep impact crater",
+        "A frozen ocean of methane"
+      ],
+      "correct_index": 1,
+      "duration": 10
+    },
+    {
+      "id": 11,
+      "about_planet_order": 6,
+      "about_planet_name": "Saturn",
+      "triggered_after_planet": 6,
+      "seq": 1,
+      "question": "Which planet is best known for its bright, extensive system of icy rings?",
+      "options": [
+        "Uranus",
+        "Neptune",
+        "Jupiter",
+        "Saturn"
+      ],
+      "correct_index": 3,
+      "duration": 10
+    },
+    {
+      "id": 12,
+      "about_planet_order": 6,
+      "about_planet_name": "Saturn",
+      "triggered_after_planet": 6,
+      "seq": 2,
+      "question": "What are Saturn's rings mainly made of?",
+      "options": [
+        "Fire and dust",
+        "Ice and rocky particles",
+        "Liquid water",
+        "Gas and clouds"
+      ],
+      "correct_index": 1,
+      "duration": 10
+    },
+    {
+      "id": 13,
+      "about_planet_order": 7,
+      "about_planet_name": "Uranus",
+      "triggered_after_planet": 7,
+      "seq": 1,
+      "question": "Which planet rotates on its side, with an axial tilt of nearly 98 degrees?",
+      "options": [
+        "Neptune",
+        "Uranus",
+        "Saturn",
+        "Venus"
+      ],
+      "correct_index": 1,
+      "duration": 10
+    },
+    {
+      "id": 14,
+      "about_planet_order": 7,
+      "about_planet_name": "Uranus",
+      "triggered_after_planet": 7,
+      "seq": 2,
+      "question": "Which statement about Uranus is correct?",
+      "options": [
+        "It is the closest planet to the Sun",
+        "It has an axial tilt of approximately 98 degrees",
+        "It is the largest planet in the Solar System",
+        "It is known as the Red Planet"
+      ],
+      "correct_index": 1,
+      "duration": 10
+    },
+    {
+      "id": 15,
+      "about_planet_order": 8,
+      "about_planet_name": "Neptune",
+      "triggered_after_planet": 8,
+      "seq": 1,
+      "question": "Which planet is the farthest major planet from the Sun?",
+      "options": [
+        "Uranus",
+        "Saturn",
+        "Neptune",
+        "Mercury"
+      ],
+      "correct_index": 2,
+      "duration": 10
+    },
+    {
+      "id": 16,
+      "about_planet_order": 8,
+      "about_planet_name": "Neptune",
+      "triggered_after_planet": 8,
+      "seq": 2,
+      "question": "What is Neptune particularly known for?",
+      "options": [
+        "Having the strongest winds in the Solar System",
+        "Having the largest rings",
+        "Being the hottest planet",
+        "Having liquid water oceans on its surface"
+      ],
+      "correct_index": 0,
+      "duration": 10
+    },
+    {
+      "id": 17,
+      "about_planet_order": 3,
+      "about_planet_name": "Earth",
+      "triggered_after_planet": 3,
+      "seq": 3,
+      "random": true,
+      "duration": 15,
+      "question": "Which of these courses is your favorite and feels the easiest to learn?",
+      "options": [
+        "Mobile Application Development",
+        "3D Computer Graphics and Animation",
+        "Network Security",
+        "Software Engineering"
+      ],
+      "correct_index": 1
+    },
+    {
+      "id": 18,
+      "about_planet_order": 5,
+      "about_planet_name": "Jupiter",
+      "triggered_after_planet": 5,
+      "seq": 3,
+      "random": true,
+      "duration": 15,
+      "question": "Who is the GOAT in Lecture 1?",
+      "options": [
+        "Rahsya",
+        "Ferdinan",
+        "Yarisunal",
+        "Arya"
+      ],
+      "correct_index": 2
+    }
+  ]
+}

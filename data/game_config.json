@@ -1,0 +1,40 @@
+{
+  "game_title": "AstroHop",
+  "engine": "UPBGE 0.50",
+  "total_planets": 8,
+  "initial_lives": 3,
+  "initial_score": 0,
+  "scoring": {
+    "planet_info_points": 10,
+    "quiz_correct_points": 5,
+    "quiz_wrong_points": -5,
+    "max_possible_score": 170,
+    "allow_negative_score": true
+  },
+  "checkpoints_after_planets": [
+    2,
+    4,
+    6
+  ],
+  "world_axes": {
+    "progression": "+X",
+    "height": "+Z",
+    "camera_look": "+Y",
+    "locked_plane": "X-Z"
+  },
+  "palette": {
+    "background_navy": "#0B1030",
+    "panel_blue": "#14214A",
+    "accent_yellow": "#FFC857",
+    "accent_green": "#1D9E75",
+    "text_white": "#F4F6FA",
+    "platform_slate": "#5F6B7A"
+  },
+  "save_file": "saves/score_history.json",
+  "quiz": {
+    "jumps_before_quiz": 4,
+    "quiz_seconds": 10,
+    "info_panel_seconds": 15,
+    "options_per_question": 4
+  }
+}

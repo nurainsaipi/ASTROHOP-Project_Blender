@@ -1,0 +1,15 @@
+# Blender backup & Python cache
+*.blend1
+*.blend2
+__pycache__/
+*.pyc
+
+# Backup & temporary files
+backups/
+backup_before_planet_ui/
+backup_indonesian/
+*.bak_before_*
+Main_Game_BACKUP_*.blend
+
+# Draft video (optional - remove this line if you want to include it)
+story/draft1.mp4
